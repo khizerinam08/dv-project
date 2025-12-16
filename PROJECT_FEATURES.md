@@ -1,4 +1,4 @@
-# CrimeScope LA - Project Features & Insights
+# Project Features & Insights
 
 ## 📋 Table of Contents
 - [Project Overview](#project-overview)
@@ -361,4 +361,4 @@ While not currently implemented, potential future features could include:
 
 ## 📝 Summary
 
-**CrimeScope LA** provides a powerful, user-friendly platform for exploring Los Angeles crime data through multiple visualization lenses. The combination of interactive mapping, flexible filtering, temporal analysis, and statistical charts enables users to discover meaningful patterns and insights that would be difficult to identify in raw data alone. The platform's URL-based state management and export capabilities ensure that findings can be easily shared and integrated into decision-making processes.
+This platform provides a powerful, user-friendly interface for exploring Los Angeles crime data through multiple visualization lenses. The combination of interactive mapping, flexible filtering, temporal analysis, and statistical charts enables users to discover meaningful patterns and insights that would be difficult to identify in raw data alone. The platform's URL-based state management and export capabilities ensure that findings can be easily shared and integrated into decision-making processes.
